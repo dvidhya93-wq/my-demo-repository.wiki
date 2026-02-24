@@ -1,4 +1,4 @@
-# Recipe for Cardamon/Ginger Tea 
+# Recipe for Cardamom/Ginger Tea 
 ## Materials required:
   * Water (1 cup)
   * Tea powder
