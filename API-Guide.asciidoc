@@ -1,0 +1,73 @@
+= Payment API Guide
+first guide
+
+
+== Overview
+This guide explains how to configure the payment API +
+
+Second line
+
+Steps
+
+* First bullet
+* Second Bullet
+** Second 1
+** Second 2
+
+. Numbering
+
+
+NOTE: This is an important file.
+
+WARNING: Do not share proprietary information.
+
+
+. Table 1
+
+|===
+[width = "100%", col  ]
+ |Parameter|Description|
+|===
+===
+
+Table format 
+.API
+[width="100%",cols"30,70a",options=headers",]
+|====
+|Fields|Descrption
+|Code| The uq code
+|====
+
+[source, Json]
+----
+{"Client-id": 1234
+"enable": true
+}
+----
+api-auth'adoc
+
+A title
+
+[Source,json]
+----
+{
+cient_id:1234
+"enbale": true
+}
+
+----
+
+images::SnagIt.png
+
+
+xref:: https://asciidoctor.org/
+
+
+xref:google.com [Google website]
+
+link:oracle.com[]
+
+
+*API*
+
+_API_
